@@ -7,17 +7,17 @@ const STEPS = [
   {
     step: '01',
     title: 'Funds Locked',
-    description: 'Originating bank locks funds in a segregated custody account.',
+    description: 'Originating bank locks funds in a segregated account.',
   },
   {
     step: '02',
-    title: 'Tokens Minted',
-    description: 'Digital tokens are minted 1:1 against the locked collateral.',
+    title: 'Tokens Issued',
+    description: 'Equivalent tokens are issued 1:1 and recorded on a shared ledger.',
   },
   {
     step: '03',
     title: 'Instant Transfer',
-    description: 'Tokens move across borders in seconds on the settlement rail.',
+    description: 'Tokens move across institutions in seconds on the settlement network.',
   },
   {
     step: '04',
@@ -27,7 +27,7 @@ const STEPS = [
   {
     step: '05',
     title: 'Settlement Complete',
-    description: 'Full audit trail recorded. Both parties confirmed in real time.',
+    description: 'Funds are credited with full audit visibility and real-time confirmation.',
   },
 ];
 
@@ -51,9 +51,9 @@ export default function HowItWorks() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-5">
           {STEPS.map((item, i) => (
             <Animate key={item.step} delay={200 + i * 100} direction="up">
-              <div className="relative rounded-[16px] sm:rounded-[20px] bg-[rgba(17,16,15,0.25)] backdrop-blur-[12px] p-5 sm:p-6 h-full flex flex-col">
+              <div className="relative rounded-[16px] sm:rounded-[20px] bg-[rgba(17,16,15,0.5)] backdrop-blur-[20px] p-5 sm:p-6 h-full flex flex-col">
                 {/* Step number */}
-                <span className="text-white/15 text-[40px] sm:text-[48px] font-normal leading-[1] mb-4 sm:mb-5">
+                <span className="text-white/20 text-[40px] sm:text-[48px] font-normal leading-[1] mb-4 sm:mb-5">
                   {item.step}
                 </span>
 
@@ -68,7 +68,7 @@ export default function HowItWorks() {
                 </h3>
 
                 {/* Description */}
-                <p className="text-white/50 text-[13px] sm:text-[14px] font-[450] leading-[1.5]">
+                <p className="text-white/70 text-[13px] sm:text-[14px] font-[450] leading-[1.5]">
                   {item.description}
                 </p>
               </div>
